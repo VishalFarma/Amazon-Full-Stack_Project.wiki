@@ -30,7 +30,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 
 *To Develop:*
 
-- Sales History
+- Sales History, Platform commission price
 
 <ins>**Security**</ins>
 
