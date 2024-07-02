@@ -12,15 +12,15 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 - Name, ID, Quant, Price
 - adjusting stock number when items are brought / Refunds
 
-*To Develop:*\
-Reviews, Price History, Delivery Options ...
+*To Develop:*
+- Reviews, Price History, Delivery Options ...
 
 
 <ins>**Consumer - Users**</ins>
 - Username/Password, Email, Phone-number, Card details, Adress
 
 
-*To Develop:*\
+*To Develop:*
 
 - 2FA, Purchase History, Refund application, Wish List, Email notifs for (discounts on wish lists, delivery status, Card expiration, confirmation and billings, email when password change, new login notif) ... 
 
@@ -28,7 +28,7 @@ Reviews, Price History, Delivery Options ...
 
 - Stock, Ship from, Description about product/Specification i.e Measurements,
 
-*To Develop:*\
+*To Develop:*
 
 - Sales History
 
