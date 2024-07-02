@@ -10,7 +10,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 
 <ins>**Inventory**</ins>
 - Name, ID, Quant, Price
-- adjusting stock number when items are brought / Refunds
+- adjusting stock number when items are bought / refunded
 
 *To Develop:*
 - Reviews, Price History, Delivery Options ...
