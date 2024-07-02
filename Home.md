@@ -8,11 +8,11 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 
 ### Data Bases
 
-**Inventory** 
+#### **Inventory** 
 - Name, ID, Quant, Price
 - adjusting stock number when items are brought / Refunds
 
-To Develop:
+<ins>To Develop</ins>
 Reviews, Price History, Delivery Options ...
 
 
