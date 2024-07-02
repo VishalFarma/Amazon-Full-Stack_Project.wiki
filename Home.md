@@ -8,7 +8,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 
 ### Data Bases
 
-<ins>**Inventory**</ins>
+#### <ins>**Inventory**</ins>
 - Name, ID, Quant, Price
 - adjusting stock number when items are bought / refunded
 
@@ -16,7 +16,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 - Reviews, Price History, Delivery Options ...
 
 
-<ins>**Consumer - Users**</ins>
+#### <ins>**Consumer - Users**</ins>
 - Username/Password, Email, Phone-number, Card details, Adress
 
 
@@ -24,7 +24,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 
 - 2FA, Purchase History, Refund application, Wish List, Email notifs for (discounts on wish lists, delivery status, Card expiration, confirmation and billings, email when password change, new login notif) ... 
 
-<ins>**Suppliers- Users**</ins>
+#### <ins>**Suppliers- Users**</ins>
 
 - Stock, Ship from, Description about product/Specification i.e Measurements,
 
@@ -32,7 +32,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 
 - Sales History, Platform commission price
 
-<ins>**Security**</ins>
+#### <ins>**Security**</ins>
 
 - Encryption, Sign-in Verification (captcha), Forgot password ...
 
@@ -40,7 +40,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 
 ### Pages:
 
-<ins>**Consumer**</ins>
+#### <ins>**Consumer**</ins>
 
 - Home page
  - Option to go to other pages
@@ -49,7 +49,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
  - Confirmation Page
  - Cart Page - Cart Preview - Cart Details page (Delivery Type, Address, Card details)
 
-<ins>**Supplier: (Proof of concept)**</ins>
+#### <ins>**Supplier: (Proof of concept)**</ins>
 
 - Shopfront page (place to add to products), descriptions.
 - Confirmation page
