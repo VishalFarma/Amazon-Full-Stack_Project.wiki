@@ -13,7 +13,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 - adjusting stock number when items are brought / Refunds
 
 <ins>To Develop</ins>
-/n
+\n
 Reviews, Price History, Delivery Options ...
 
 
