@@ -48,6 +48,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
  - Items page
  - Confirmation Page
  - Cart Page - Cart Preview - Cart Details page (Delivery Type, Address, Card details)
+ - hover enlarge
 
 #### <ins>**Supplier: (Proof of concept)**</ins>
 
