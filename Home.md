@@ -12,7 +12,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 - Name, ID, Quant, Price
 - adjusting stock number when items are brought / Refunds
 
-*To Develop*/
+*To Develop*\
 Reviews, Price History, Delivery Options ...
 
 
