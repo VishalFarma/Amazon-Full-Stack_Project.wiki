@@ -8,7 +8,7 @@ Welcome to the Amazon-Full-Stack_Project wiki!
 
 ### Data Bases
 
-<ins>**Inventory**</ins>\
+<ins>**Inventory**</ins>
 - Name, ID, Quant, Price
 - adjusting stock number when items are brought / Refunds
 
